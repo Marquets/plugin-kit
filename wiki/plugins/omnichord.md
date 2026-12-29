@@ -7,7 +7,7 @@ tags: [plugin, sampler]
 
 # Omnichord
 
-Repo: `Marquets/omnichord`. El plugin está en `JUCE_Plugin/`. VST3 y Standalone, versión 1.0.0.
+Repo: `Marquets/omnichord`. El plugin está en `JUCE_Plugin/`. VST3 y Standalone, versión 1.0.1.
 
 ## Parámetros
 
@@ -23,7 +23,7 @@ Repo: `Marquets/omnichord`. El plugin está en `JUCE_Plugin/`. VST3 y Standalone
 | `memory`, `tempoSync` | sí/no | sí |
 | `multiOutput` | sí/no | no |
 
-Cuatro salidas estéreo: Main, Chords, Strum y Rhythm. Las tres últimas vienen desactivadas.
+Cuatro salidas estéreo: Main, Chords, Strum y Rhythm. Las tres últimas vienen desactivadas. Con `multiOutput`, la parte cuya salida no esté habilitada en el DAW suena por Main. Ver [[multi-out-salidas-apagadas]].
 
 ## Samples
 
@@ -35,7 +35,8 @@ Cuatro salidas estéreo: Main, Chords, Strum y Rhythm. Las tres últimas vienen 
 
 ## Pendiente
 
-- **Se cierra en pluginval** (nivel 5, prueba de automatización, siempre). Ya pasaba en la versión del 2026-12-28. Causa sin investigar.
+- El `.pkg` 1.0.0 y el plugin instalado en el Mac del estudio aún se cierran con MULTI-OUT. Falta el instalador 1.0.1; la versión va escrita a mano en `crear-instaladores.sh`.
+- Con salidas separadas, `tone` y `reverb` solo afectan a los acordes. Decidir si es lo que se quiere.
 - `OmnichordEngine.cpp` lleva dos rutas `/Users/estudio/...` escritas a mano para buscar samples.
 
 Relacionado: [[interfaz-micro]], [[compilar]], [[samples]]

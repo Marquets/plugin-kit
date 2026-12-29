@@ -40,6 +40,7 @@ Los `[[enlaces]]` no funcionan al verla en la web de GitHub.
 | Síntoma | Nota |
 |---|---|
 | El instalador termina bien, pero el DAW sigue cargando la versión vieja | [[instalador-sigue-copia-vieja]] |
+| El plugin se cierra al activar varias salidas | [[multi-out-salidas-apagadas]] |
 
 ## Cómo añadir algo
 
