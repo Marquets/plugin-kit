@@ -7,7 +7,7 @@ tags: [git]
 
 # Repos y git
 
-Un repo por plugin y `plugin-kit` para lo común, todos en `github.com/Marquets`. Los nuevos, privados.
+Un repo por plugin y `plugin-kit` para lo común, todos en `github.com/Marquets`. Son públicos: lo que se sube lo ve cualquiera.
 
 - **Fuera de git:** samples, builds, `JuceLibraryCode/`, `.pkg` y `.zip`. Revisa `git status` antes del primer commit.
 - **Identidad:** el Mac del estudio firma por defecto con el correo de Heritage. En cada clon personal, configura `user.name` y `user.email` con `git config`, sin `--global`.
