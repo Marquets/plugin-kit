@@ -35,6 +35,7 @@ Cuatro salidas estéreo: Main, Chords, Strum y Rhythm. Las tres últimas vienen 
 
 ## Pendiente
 
+- **Se cierra en pluginval** (nivel 5, prueba de automatización, siempre). Ya pasaba en la versión del 2026-12-28. Causa sin investigar.
 - `OmnichordEngine.cpp` lleva dos rutas `/Users/estudio/...` escritas a mano para buscar samples.
 
 Relacionado: [[interfaz-micro]], [[compilar]], [[samples]]

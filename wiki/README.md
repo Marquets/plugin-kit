@@ -10,16 +10,21 @@ tags: [meta]
 Markdown con `[[enlaces]]`. Ábrela en Obsidian como bóveda (carpeta `wiki/`) o léela en un editor.
 Los `[[enlaces]]` no funcionan al verla en la web de GitHub.
 
-## Plugins
+## Instrumentos: la familia principal
 
 | Plugin | Qué es | Estado |
 |---|---|---|
-| [[mellotron]] | Teclado de cintas | Principal |
-| [[omnichord]] | Acordes y cuerdas | Principal |
-| [[vinyl-drums]] | Batería en vinilo | Principal, código en el Mac de casa |
-| [[cr-78]] | Caja de ritmos | Principal, código en el Mac de casa |
+| [[mellotron]] | Teclado de cintas | En GitHub |
+| [[omnichord]] | Acordes y cuerdas | En GitHub |
+| [[vinyl-drums]] | Batería en vinilo | Código en el Mac de casa |
+| [[cr-78]] | Caja de ritmos | Código en el Mac de casa |
 
-Visual Mixer y Alignoli también son de la familia. Tendrán nota cuando se trabaje en ellos.
+## Herramientas: en pruebas
+
+| Plugin | Qué es |
+|---|---|
+| [[visual-mixer]] | Mezclar viendo las pistas como esferas |
+| [[alignoli]] | Alinear dobles de voz con una guía |
 
 ## Convenciones
 

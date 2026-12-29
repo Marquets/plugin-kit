@@ -13,6 +13,8 @@ El DAW reconoce el plugin por estos códigos. Si cambian, las sesiones guardadas
 |---|---|---|---|
 | [[mellotron]] | `Manu` | `M1l2` | `com.yourcompany.Mellotron` |
 | [[omnichord]] | `Mrqt` | `Omni` | `com.yourcompany.Omnichord` |
+| [[visual-mixer]] | `Mgpx` | `Vmix` | sin definir en CMake |
+| [[alignoli]] | `Algl` | `Algn` | `com.alignoli.Alignoli` |
 | [[vinyl-drums]], [[cr-78]] | por anotar | por anotar | por anotar |
 
 - Los ids de parámetros tampoco se cambian: los usan sesiones, presets y la interfaz.

@@ -8,7 +8,7 @@ tags: [plugin, sampler]
 # Mellotron
 
 Repo: `Marquets/Mellotron`. El plugin está en `JUCE_Plugin/`; el resto es la versión para Daisy Seed y el emulador web.
-VST3 y Standalone, versión 1.0.0.
+VST3 y Standalone, versión 1.0.0. Rama de trabajo: `develop`. La versión del 2026-12-28, con el diseño antiguo incluido, está en `_mellotron-version-2026-12-28`, en el Mac del estudio.
 
 ## Parámetros
 
@@ -31,8 +31,8 @@ VST3 y Standalone, versión 1.0.0.
 
 ## Pendiente
 
-- El repo es público y su rama `develop` contiene 783 WAV. Decidir si pasa a privado. Ver [[samples]].
-- Hay cambios locales sin commit en el Mac del estudio (visto el 2026-12-29).
+- El emulador web (`marquets.github.io/Mellotron`) lee los 783 WAV de `Samples/` en la rama `develop`. No borrarlos ni pasar el repo a privado sin contar con que la web deja de sonar. Falta comprobar si se pueden distribuir. Ver [[samples]].
+- Los presets se guardaban antes en `~/Library/Application Support/Mellotron/Presets`. Los de entonces no aparecen en la versión actual.
 - `parameterChanged` llama a `loadInstruments`, que lee de disco. Sin comprobar: si el DAW automatiza `instA` o `instB`, podría ejecutarse en el hilo de audio.
 
 Relacionado: [[interfaz-micro]], [[compilar]], [[identidad-del-plugin]]

@@ -12,6 +12,7 @@ Página web dentro de un `WebBrowserComponent` de JUCE 8. La usan [[mellotron]] 
 | Archivo | Qué hace |
 |---|---|
 | `Source/MicroEditor.h` | Aloja la página y la sincroniza con los parámetros |
+| `Source/Presets.h` | Guarda y carga los presets, un XML por preset |
 | `UI/assets/juce-bridge.js` | El otro lado del puente. Fuera del plugin no hace nada y la página es una maqueta |
 | `UI/assets/micro.js`, `micro.css` | Controles: `m-knob`, `m-fader`, `m-seg`, `m-check`, `m-step` |
 | `UI/assets/skins.js` | Temas de color comunes |

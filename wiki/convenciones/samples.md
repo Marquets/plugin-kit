@@ -7,7 +7,7 @@ tags: [samples, licencias]
 
 # Samples
 
-**No se suben a git ni se publican**, tampoco dentro de un `.pkg`. Haz copia aparte: git no los guarda.
+**No se suben a git ni se publican**, tampoco dentro de un `.pkg`. Única excepción: `Samples/` de [[mellotron]], que usa su emulador web. Haz copia aparte: git no los guarda.
 
 ## Origen
 
